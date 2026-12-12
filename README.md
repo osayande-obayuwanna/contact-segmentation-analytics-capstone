@@ -1,2 +1,90 @@
-# contact-segmentation-analytics-capstone
-MGMT-6219 Data Analytics Capstone project showcasing data preparation, exploratory data analysis, contact segmentation, clustering, interactive dashboards and business insights.
+# Advanced Contact Data Segmentation and Analysis for AI Insights
+
+**MGMT-6219 | Data Analytics Capstone | Fall 2026**
+
+**Author:** Osayande Nelson Obayuwanna  
+**Project Type:** Industry-Based Analytics Project (Riipen – Team 4)
+
+## 1. About the Project
+
+This capstone project was completed in collaboration with an IT consulting and technology services company through the Riipen platform.
+
+The project aimed to transform business contact data into meaningful segments that could support targeted marketing, business development and strategic decision-making.
+
+Although the original project focused on individual likes and interests, the available data primarily described company characteristics and business activities. Our team therefore adjusted the analytical approach to focus on company-level segmentation, market opportunities and potential outreach strategies.
+
+The project combined data preparation, exploratory data analysis, machine learning, interactive dashboarding and business recommendations.
+
+## 2. My Role and Individual Contributions
+
+As a member of a six-person analytics team, my main contributions focused on responsible data management, analytical documentation and communicating business insights.
+
+My individual contributions included:
+
+- **Data Privacy, Ethics and Governance:** Contributed to confidentiality considerations, responsible data handling and the identification of ethical risks and analytical limitations.
+- **Final Report Writing and Review:** Supported the preparation and review of project documentation to ensure that findings were communicated clearly and accurately.
+- **Business Recommendations:** Contributed to translating analytical findings into practical recommendations for targeted marketing and business development.
+- **PowerPoint Design and Presentation:** Contributed to the preparation of presentation materials and presented the introductory sections of our final project presentation.
+
+The experience helped me understand that successful analytics projects require more than technical modelling. They also require responsible data management, teamwork, business understanding and effective communication.
+
+## 3. Key Skills and Tools
+
+### Individual skills demonstrated
+
+- Data privacy, ethics and governance
+- Analytical report writing
+- Business insight interpretation
+- Strategic recommendations
+- Data storytelling
+- Stakeholder communication
+- Team collaboration
+
+### Technical tools used across the team project
+
+- **Python:** Data preparation and statistical analysis.
+- **Pandas and NumPy:** Data manipulation and transformation.
+- **Scikit-learn:** K-Means clustering and model evaluation.
+- **Matplotlib:** Exploratory data visualization.
+- **Jupyter Notebook:** Analytical workflow documentation.
+- **Power BI and DAX:** Interactive dashboard development and business intelligence.
+- **Microsoft PowerPoint:** Presentation and communication of findings.
+- **Microsoft Project:** Project scheduling and timeline management.
+- **GitHub:** Portfolio organization and project documentation.
+
+## 4. Project Highlights
+
+- Consolidated and prepared business contact records through systematic data cleaning, standardization and quality validation.
+- Applied K-Means clustering to identify seven company segments with distinct business characteristics.
+- Evaluated alternative cluster configurations using the elbow method, silhouette scores and business interpretability.
+- Developed a three-page interactive Power BI dashboard covering business segments, company profiles, geographic patterns and buyers.
+- Formulated strategic recommendations to support targeted outreach and future business development.
+
+The technical deliverables were completed collaboratively by the project team. The individual contributions described above represent my specific involvement.
+
+## 5. How to Navigate the Repository
+
+The repository is organized around the following proposed folders:
+
+| Folder | Description |
+|---|---|
+| notebooks/ | Approved Python analysis and clustering notebooks |
+| dashboard/ | Approved Power BI dashboard artifacts |
+| visuals/ | Non-confidential analytical charts and dashboard screenshots |
+| reports/ | Approved project reports and presentation materials |
+| project-management/ | Project planning, scheduling and risk management documentation |
+| documentation/ | Data preparation, methodology, ethics and governance documentation |
+
+Only materials authorized for portfolio sharing will be included.
+
+## 6. Privacy and Client Confidentiality
+
+This project involved client-provided business and contact information. To respect confidentiality obligations, the original dataset, personal contact details, access credentials and restricted business information are not included in this portfolio.
+
+The client has been anonymized in this overview. Any shared artifacts must be reviewed and approved before publication.
+
+The analytical findings are intended to support human decision-making. Company-level characteristics should not be interpreted as confirmed individual preferences, purchasing intentions or customer interests.
+
+---
+
+This portfolio demonstrates my development as an emerging data analytics professional, with particular strengths in responsible data management, business interpretation and communicating analytical findings.
