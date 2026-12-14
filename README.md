@@ -32,25 +32,25 @@ The experience helped me understand that successful analytics projects require m
 
 ### Individual skills demonstrated
 
-- Data privacy, ethics and governance
-- Analytical report writing
-- Business insight interpretation
-- Strategic recommendations
-- Data storytelling
-- Stakeholder communication
-- Team collaboration
+- [Data privacy, ethics and governance](documentation/)
+- [Analytical report writing](reports/)
+- [Business insight interpretation](visuals/)
+- [Strategic recommendations](reports/)
+- [Data storytelling](dashboard/)
+- [Stakeholder communication](reports/)
+- [Team collaboration](project-management/)
 
 ### Technical tools used across the team project
 
-- **Python:** Data preparation and statistical analysis.
-- **Pandas and NumPy:** Data manipulation and transformation.
-- **Scikit-learn:** K-Means clustering and model evaluation.
-- **Matplotlib:** Exploratory data visualization.
-- **Jupyter Notebook:** Analytical workflow documentation.
-- **Power BI and DAX:** Interactive dashboard development and business intelligence.
-- **Microsoft PowerPoint:** Presentation and communication of findings.
-- **Microsoft Project:** Project scheduling and timeline management.
-- **GitHub:** Portfolio organization and project documentation.
+- **[Python](notebooks/):** Data preparation and statistical analysis.
+- **[Pandas and NumPy](notebooks/):** Data manipulation and transformation.
+- **[Scikit-learn](notebooks/):** K-Means clustering and model evaluation.
+- **[Matplotlib](visuals/):** Exploratory data visualization.
+- **[Jupyter Notebook](notebooks/):** Analytical workflow documentation.
+- **[Power BI and DAX](dashboard/):** Interactive dashboard development and business intelligence.
+- **[Microsoft PowerPoint](reports/):** Presentation and communication of findings.
+- **[Microsoft Project](project-management/):** Project scheduling and timeline management.
+- **[GitHub](README.md):** Portfolio organization and project documentation.
 
 ## 4. Project Highlights
 
