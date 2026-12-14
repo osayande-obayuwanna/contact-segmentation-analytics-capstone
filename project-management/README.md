@@ -6,4 +6,4 @@ The project management activities included task scheduling, allocation of team r
 
 These activities supported effective collaboration, accountability and the timely completion of project deliverables.
 
-Only project management artifacts approved for portfolio sharing will be included in this folder.
+These project management artifacts demonstrate the planning, coordination and risk management activities undertaken during the capstone project. Sharing of these materials remains subject to applicable client confidentiality requirements and permissions..
