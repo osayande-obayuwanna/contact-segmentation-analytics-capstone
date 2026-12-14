@@ -75,11 +75,11 @@ The repository contains the following folders and portfolio artifacts:
 | [Project management](project-management/) | [Risk assessment](project-management/Project_Management_and_Risk_Assessment.md), [Team responsibilities](project-management/Team_Roles_and_Responsibility_Matrix.md), [Project timeline](project-management/Gantt_Chart_and_Project_Timeline.md) |
 | [Documentation](documentation/) | [Data privacy, ethics and governance](documentation/Data_Privacy_Ethics_and_Governance.md) |
 
-The dashboard screenshots are redacted to protect client information. The repository remains private, and sharing is subject to applicable confidentiality obligations.
+The dashboard screenshots showcase the original Power BI dashboard developed by the project team. The repository is maintained for academic review, and sharing remains subject to applicable client confidentiality requirements and permissions.
 
 ## 6. Privacy and Client Confidentiality
 
-This project involved client-provided business and contact information. To respect confidentiality obligations, the original dataset, personal contact details, access credentials and restricted business information are not included in this portfolio.
+This project involved client-provided business and contact information. The original dataset, personal contact details and access credentials are not included in this portfolio. The portfolio contains selected analytical artifacts for academic review, subject to applicable client confidentiality requirements and permissions.
 
 The client has been anonymized in this overview. Any shared artifacts must be reviewed and approved before publication.
 
