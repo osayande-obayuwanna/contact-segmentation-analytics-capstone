@@ -6,4 +6,4 @@ My individual contributions included writing and reviewing the final report, dev
 
 These activities strengthened my ability to interpret analytical findings, communicate insights to non-technical stakeholders and connect data analysis to business decision-making.
 
-Only materials approved for portfolio sharing will be included in this folder.
+The report and presentation are portfolio adaptations of the original capstone deliverables. Sharing of these materials remains subject to applicable client confidentiality requirements and permissions.
