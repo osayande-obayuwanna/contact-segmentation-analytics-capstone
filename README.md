@@ -64,18 +64,18 @@ The technical deliverables were completed collaboratively by the project team. T
 
 ## 5. How to Navigate the Repository
 
-The repository is organized around the following proposed folders:
+The repository contains the following folders and portfolio artifacts:
 
-| Folder | Description |
+| Folder | Contents |
 |---|---|
-| notebooks/ | Approved Python analysis and clustering notebooks |
-| dashboard/ | Approved Power BI dashboard artifacts |
-| visuals/ | Non-confidential analytical charts and dashboard screenshots |
-| reports/ | Approved project reports and presentation materials |
-| project-management/ | Project planning, scheduling and risk management documentation |
-| documentation/ | Data preparation, methodology, ethics and governance documentation |
+| [Notebooks](notebooks/) | [Python analysis and clustering notebook](notebooks/Contact_Segmentation_Analysis.ipynb) |
+| [Dashboard](dashboard/) | [Overview](dashboard/01_Dashboard_Overview.png), [Segment profiles](dashboard/02_Dashboard_Segment_Profiles.png), [Location and buyers](dashboard/03_Dashboard_Location_and_Buyers.png) |
+| [Visuals](visuals/) | [Elbow method](visuals/01_Elbow_Method.png), [Silhouette scores](visuals/02_Silhouette_Scores.png), [Cluster size distribution](visuals/03_Cluster_Size_Distribution.png) |
+| [Reports](reports/) | [Portfolio report (PDF)](reports/Contact_Segmentation_Portfolio_Report.pdf), [Portfolio presentation (PowerPoint)](reports/Contact_Segmentation_Portfolio_Presentation.pptx) |
+| [Project management](project-management/) | [Risk assessment](project-management/Project_Management_and_Risk_Assessment.md), [Team responsibilities](project-management/Team_Roles_and_Responsibility_Matrix.md), [Project timeline](project-management/Gantt_Chart_and_Project_Timeline.md) |
+| [Documentation](documentation/) | [Data privacy, ethics and governance](documentation/Data_Privacy_Ethics_and_Governance.md) |
 
-Only materials authorized for portfolio sharing will be included.
+The dashboard screenshots are redacted to protect client information. The repository remains private, and sharing is subject to applicable confidentiality obligations.
 
 ## 6. Privacy and Client Confidentiality
 
