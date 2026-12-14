@@ -8,4 +8,4 @@ They demonstrate the importance of presenting complex analytical findings in a c
 
 My individual contributions focused on interpreting findings, developing business recommendations and communicating insights through reporting and presentation.
 
-Only approved visualizations that protect client confidentiality will be included in this folder.
+Sharing of these visualizations remains subject to applicable client confidentiality requirements and permissions.
