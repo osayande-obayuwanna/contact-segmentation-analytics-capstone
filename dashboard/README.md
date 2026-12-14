@@ -6,6 +6,12 @@ The dashboard was designed to communicate company segmentation results, business
 
 It demonstrates how business intelligence tools can transform complex analytical findings into accessible insights that support stakeholder decision-making.
 
+## Dashboard Pages
+
+- [Dashboard Overview](01_Dashboard_Overview.png)
+- [Segment Profiles](02_Dashboard_Segment_Profiles.png)
+- [Location and Buyers](03_Dashboard_Location_and_Buyers.png)
+
 The dashboard represents the collective work of the project team.
 
-Only dashboard artifacts approved for portfolio sharing will be included in this folder to protect client confidentiality.
+These screenshots document the original Power BI dashboard developed by our capstone project team. Sharing of these materials remains subject to client confidentiality requirements and applicable permissions.
